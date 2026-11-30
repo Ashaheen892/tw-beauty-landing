@@ -292,7 +292,7 @@ const templates = [
 
 writeBundle({
   slug: "tw-beauty-landing",
-  name: { ar: "مجموعة التجميل", en: "Beauty" },
+  name: { ar: "مجموعة التجميل", en: "Beauty Collection" },
   description: {
     ar: "صفحتا هبوط لمتاجر التجميل والعناية. غلاف تعرض المنتج ومنتقي الدرجة والمقارنة قبل وبعد والروتين والمكوّنات والأطقم، ولمسة تختصر الطريق إلى الدرجة والأطقم.",
     en: "Two landing pages for beauty and skincare stores. Ghilaf shows the product, a shade finder, before and after, the routine, ingredients and kits. Lamsa goes straight to the shade and kits.",
