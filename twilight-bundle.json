@@ -5186,20 +5186,20 @@
         {
             "id": "19a09606-ae11-4761-9eab-47e2c53a09db",
             "path": "templates.ghilaf",
-            "category_id": "",
+            "category_id": 665151403,
             "primary_color": "#f07a5c",
-            "thumbnail": "",
-            "is_default": true,
-            "public_preview_url": "https://salla.design/preview/s/4fayz807gu4y/ghilaf"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/4fayz807gu4y/ghilaf",
+            "is_default": true
         },
         {
             "id": "b3f0db24-3509-4093-a1ad-1e019be30838",
             "path": "templates.lamsa",
-            "category_id": "",
+            "category_id": null,
             "primary_color": "#8f7ae0",
-            "thumbnail": "",
-            "is_default": false,
-            "public_preview_url": "https://salla.design/preview/s/4fayz807gu4y/lamsa"
+            "thumbnail": null,
+            "public_preview_url": "https://salla.design/preview/s/4fayz807gu4y/lamsa",
+            "is_default": false
         }
     ]
 }
