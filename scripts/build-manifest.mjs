@@ -265,6 +265,49 @@ const components = [
     }),
   },
   {
+    title: "فقاعة الدرجة",
+    icon: "sicon-star2",
+    name: "shade-burst",
+    props: { "min-height": "0" },
+    fields: [
+      sw("show", "إظهار فقاعة العرض", true, "ترتفع من أسفل الصفحة، والفقاعة تبقى لإعادة فتحها."),
+      plain("delay", "بعد كم ثانية", "3", "رقم. صفر يعني فور فتح الصفحة."),
+      sw("once", "مرة واحدة في الزيارة", true, "إذا أغلقتها الزائرة لا تعود تلقائياً في هذه الزيارة."),
+      text("bubble", "نص الفقاعة", L("جديد", "New"), { max: 12 }),
+      text("kicker", "السطر العلوي", L("عرض الدرجة", "Shade offer")),
+      text("title", "العنوان", L("الأساس مع برايمر اللمعة", "Foundation with the glow primer")),
+      area("text", "النص", L("اختاري درجتك هذا الأسبوع ويصل البرايمر مع الطلب.", "Choose your shade this week and the primer arrives with the order.")),
+      text("shade", "اسم الدرجة", L("وسط دافئ", "Warm medium"), { max: 40 }),
+      image("image", "صورة المنتج", "المقاس المقترح 1200×600 بكسل، تُقص كبسولة عريضة.", IMG.hero),
+      text("price", "السعر", L("١٨٩ ر.س", "SAR 189"), { max: 30 }),
+      text("old_price", "السعر قبل الخصم", L("٢٤٠ ر.س", "SAR 240"), { max: 30 }),
+      text("button", "نص الزر", L("اختاري الدرجة", "Choose your shade")),
+      url("url", "رابط الزر", "#shades", buyHint),
+    ],
+  },
+  {
+    title: "كبسولات الروتين",
+    icon: "sicon-play",
+    name: "capsule-run",
+    props: { "min-height": "640px" },
+    fields: [
+      text("kicker", "السطر العلوي", L("الروتين", "The routine")),
+      text("title", "عنوان القسم", L("كبسولات العناية", "Care capsules")),
+      area("text", "النص", L("حرّكي الصف، والكبسولة في الوسط تشتغل وحدها.", "Slide the row. The capsule in the middle plays on its own.")),
+      collection("clips", "كبسولة", [
+        text("title", "العنوان", L("المرطب", "Moisturizer"), { max: 60 }),
+        text("caption", "سطر صغير", L("خطوة الصباح", "Morning step"), { max: 80 }),
+        image("poster", "صورة الغلاف", "المقاس المقترح 720×1280 بكسل، تُقص كبسولة طويلة."),
+        plain("video", "رابط الفيديو", "", "ملف mp4 مباشر."),
+      ], [
+        { title: L("المرطب", "Moisturizer"), caption: L("خطوة الصباح", "Morning step"), poster: IMG.hero, video: "https://videos.pexels.com/video-files/7010920/7010920-sd_360_640_25fps.mp4" },
+        { title: L("السيروم", "Serum"), caption: L("قبل الكريم", "Before the cream"), poster: IMG.serum, video: "https://videos.pexels.com/video-files/12322705/12322705-sd_360_640_30fps.mp4" },
+        { title: L("لمسة الوجه", "On the face"), caption: L("روتين قصير", "A short routine"), poster: IMG.jar, video: "https://videos.pexels.com/video-files/9698142/9698142-sd_640_360_25fps.mp4" },
+      ], 1, 6),
+      color("bg_color", "لون الخلفية"),
+    ],
+  },
+  {
     title: "فوتر اللمعة",
     icon: "sicon-store",
     name: "glow-footer",
@@ -286,8 +329,8 @@ const components = [
 
 const tail = ["glow-numbers", "lab-badges", "salon-partners", "glow-chat", "glow-footer"];
 const templates = [
-  { name: "ghilaf", is_default: true, primary_color: "#f07a5c", order: ["glow-bar", "tube-hero", "shade-match", "glow-compare", "routine-steps", "ingredient-cards", "kit-bundles", "skin-reviews", "beauty-faq", ...tail] },
-  { name: "lamsa", is_default: false, primary_color: "#8f7ae0", order: ["glow-bar", "shade-match", "kit-bundles", "glow-compare", "skin-reviews", "beauty-faq", ...tail] },
+  { name: "ghilaf", is_default: true, primary_color: "#f07a5c", order: ["glow-bar", "shade-burst", "tube-hero", "capsule-run", "shade-match", "glow-compare", "routine-steps", "ingredient-cards", "kit-bundles", "skin-reviews", "beauty-faq", ...tail] },
+  { name: "lamsa", is_default: false, primary_color: "#8f7ae0", order: ["glow-bar", "shade-burst", "shade-match", "capsule-run", "kit-bundles", "glow-compare", "skin-reviews", "beauty-faq", ...tail] },
 ];
 
 writeBundle({
