@@ -5189,7 +5189,8 @@
             "category_id": "",
             "primary_color": "#f07a5c",
             "thumbnail": "",
-            "is_default": true
+            "is_default": true,
+            "public_preview_url": "https://salla.design/preview/s/4fayz807gu4y/ghilaf"
         },
         {
             "id": "b3f0db24-3509-4093-a1ad-1e019be30838",
@@ -5197,7 +5198,8 @@
             "category_id": "",
             "primary_color": "#8f7ae0",
             "thumbnail": "",
-            "is_default": false
+            "is_default": false,
+            "public_preview_url": "https://salla.design/preview/s/4fayz807gu4y/lamsa"
         }
     ]
 }
