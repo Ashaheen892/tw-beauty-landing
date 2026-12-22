@@ -1,4 +1,4 @@
-import { L, px, text, area, plain, color, sw, image, url, collection, buyHint, headerFields, footerFields, statsFields, brandsFields, partnersFields, contactFields, writeBundle } from "./kit.mjs";
+import { L, px, text, area, plain, color, sw, image, url, collection, buyHint, statsFields, brandsFields, partnersFields, contactFields, writeBundle } from "./kit.mjs";
 
 const IMG = {
   hero: px(7691166, 1200),
@@ -23,23 +23,6 @@ const IMG = {
 const shade = (name, en, color, tone, toneEn, text, textEn) => ({ name: L(name, en), color, tone: L(tone, toneEn), text: L(text, textEn) });
 
 const components = [
-  {
-    title: "رأس اللمعة",
-    icon: "sicon-store",
-    name: "glow-bar",
-    props: { "min-height": "84px" },
-    fields: headerFields({
-      thumbDesc: "المقاس المقترح 160×96 بكسل (أفقية)، تُقص على شكل كبسولة. صورة منتج أو شعار. تظهر بحجم ٤٠×٢٤ بكسل.",
-      bars: [
-        ["إسفنجة مكياج مجاناً مع كل كريم أساس", "A free makeup sponge with every foundation", "image", "", IMG.thumb, "still"],
-        ["توصيل خلال ٢٤ ساعة في الرياض وجدة", "24-hour delivery in Riyadh and Jeddah", "icon", "sicon-shipping-fast", "", "right"],
-        ["استبدال الدرجة مجاناً خلال ١٤ يوماً", "Free shade exchange within 14 days", "icon", "sicon-star", "", "right"],
-      ],
-      brand: ["غِلاف", "Ghilaf"], mark: ["بشرة تشبهك", "skin like yours"],
-      links: [[["الدرجات", "Shades"], "#shades"], [["قبل وبعد", "Before & after"], "#compare"], [["الروتين", "Routine"], "#routine"], [["الأطقم", "Kits"], "#kits"]],
-      fontDesc: "الافتراضي خط المتجر من سلة. فعّله فقط إذا أردت خط بالو بهيجان للعناوين والمرعي للنص.",
-    }),
-  },
   {
     title: "واجهة المنتج",
     icon: "sicon-image",
@@ -307,30 +290,12 @@ const components = [
       color("bg_color", "لون الخلفية"),
     ],
   },
-  {
-    title: "فوتر اللمعة",
-    icon: "sicon-store",
-    name: "glow-footer",
-    props: { "min-height": "300px" },
-    fields: footerFields({
-      announce: ["إسفنجة مجانية مع كل كريم أساس — استبدال الدرجة مجاناً", "A free sponge with every foundation — free shade exchange"],
-      brand: ["غِلاف", "Ghilaf"], mark: ["بشرة تشبهك", "skin like yours"],
-      about: ["علامة تجميل سعودية تصنع درجات تناسب بشرة المنطقة منذ ٢٠٢٠.", "A Saudi beauty brand making shades for the region's skin since 2020."],
-      payBg: "#ffffff", payInk: "#2d1b24", payAccent: "#f07a5c",
-      col1Title: ["المنتجات", "Products"],
-      col1: [[["كريم الأساس", "Foundation"], "#shades"], [["الأطقم", "Kits"], "#kits"], [["الروتين", "Routine"], "#routine"], [["المكوّنات", "Ingredients"], "#ingredients"]],
-      col2: [[["الأسئلة", "Questions"], "#faq"], [["استبدال الدرجة", "Shade exchange"], "#faq"], [["الشحن", "Shipping"], "#faq"], [["تواصلي معنا", "Contact"], "#contact"]],
-      copyright: ["© ٢٠٢٦ غِلاف. جميع الحقوق محفوظة.", "© 2026 Ghilaf. All rights reserved."],
-      waMessage: ["مرحباً، عندي سؤال عن كريم الأساس", "Hello, I have a question about the foundation"],
-      waBg: "#f07a5c", waInk: "#ffffff", topBg: "#8f7ae0", topInk: "#ffffff",
-    }),
-  },
 ];
 
-const tail = ["glow-numbers", "lab-badges", "salon-partners", "glow-chat", "glow-footer"];
+const tail = ["glow-numbers", "lab-badges", "salon-partners", "glow-chat"];
 const templates = [
-  { name: "ghilaf", is_default: true, primary_color: "#f07a5c", order: ["glow-bar", "shade-burst", "tube-hero", "capsule-run", "shade-match", "glow-compare", "routine-steps", "ingredient-cards", "kit-bundles", "skin-reviews", "beauty-faq", ...tail] },
-  { name: "lamsa", is_default: false, primary_color: "#8f7ae0", order: ["glow-bar", "shade-burst", "shade-match", "capsule-run", "kit-bundles", "glow-compare", "skin-reviews", "beauty-faq", ...tail] },
+  { name: "ghilaf", is_default: true, primary_color: "#f07a5c", order: ["shade-burst", "tube-hero", "capsule-run", "shade-match", "glow-compare", "routine-steps", "ingredient-cards", "kit-bundles", "skin-reviews", "beauty-faq", ...tail] },
+  { name: "lamsa", is_default: false, primary_color: "#8f7ae0", order: ["shade-burst", "shade-match", "capsule-run", "kit-bundles", "glow-compare", "skin-reviews", "beauty-faq", ...tail] },
 ];
 
 writeBundle({

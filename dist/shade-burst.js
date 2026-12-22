@@ -159,9 +159,6 @@ const LIGHT = "--ink:#2d1b24; --ink-soft:#4a3340; --muted:#8a6f7b; --line:#f3d9c
 html[data-lp-editing="0"] .gf-empty, html[data-lp-editing="0"] .gf-hint { display: none !important; }
 .gf-host { display: block; width: 100%; min-width: 0; container-type: inline-size; }
 body:has(.gf-host) { background: #fff6f2; }
-html.gf-mode-light { ${LIGHT} }
-html.gf-mode-dark { ${DARK} }
-html.gf-mode-dark body:has(.gf-host) { background: #1c1218; }
 .component-card:has(> .gf-host:not(:empty)) { min-height: 0; }
 .gf-root {
   ${LIGHT}
@@ -170,13 +167,8 @@ html.gf-mode-dark body:has(.gf-host) { background: #1c1218; }
   display: block; box-sizing: border-box; color: var(--ink); background: var(--gf-section-bg, var(--page)); font-family: var(--font-main, inherit); line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
-html.gf-kit-font .gf-root { --display:'Baloo Bhaijaan 2', sans-serif; --sans:'Almarai', system-ui, sans-serif; font-family: var(--sans); }
 .gf-root.gf-light { ${LIGHT} }
-.gf-root.gf-dark, html.gf-mode-dark .gf-root.gf-auto { ${DARK} }
-@media (prefers-color-scheme: dark) {
-  html:not(.gf-mode-light) body:has(.gf-host) { background: #1c1218; }
-  html:not(.gf-mode-light) .gf-root.gf-auto { ${DARK} }
-}
+.gf-root.gf-dark { ${DARK} }
 .gf-root *, .gf-root *::before, .gf-root *::after { box-sizing: border-box; }
 .gf-root img { max-width: 100%; display: block; }
 .gf-root a { color: inherit; text-decoration: none; }
